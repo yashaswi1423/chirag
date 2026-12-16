@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#064e2b"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="100" y="200" font-family="system-ui,sans-serif" font-size="80" font-weight="900" fill="white">🌿 AyuVerify</text>
+  <text x="100" y="290" font-family="system-ui,sans-serif" font-size="36" fill="rgba(255,255,255,0.85)">Cryptographic Herbal Supply Chain Traceability</text>
+  <text x="100" y="370" font-family="system-ui,sans-serif" font-size="28" fill="rgba(255,255,255,0.65)">Ed25519 · SHA-256 · Isolation Forest · Offline-First</text>
+  <text x="100" y="440" font-family="system-ui,sans-serif" font-size="24" fill="rgba(255,255,255,0.55)">New Horizon College of Engineering · CSE Data Science · 2026–27</text>
+  <rect x="100" y="490" width="180" height="4" fill="#6ee7b7" rx="2"/>
+  <text x="100" y="540" font-family="monospace,sans-serif" font-size="20" fill="#6ee7b7">0.039ms sign · 0.049ms verify · 2.15ms ingest · 113/113 tests</text>
+</svg>

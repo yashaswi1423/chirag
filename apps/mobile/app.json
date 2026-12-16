@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "AyuVerify",
+    "slug": "ayuverify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "AyuVerify"
+    },
+    "android": {
+      "package": "com.ayuverify.app",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow AyuVerify to verify harvest collection location."
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://192.168.1.111:3001"
+    }
+  }
+}

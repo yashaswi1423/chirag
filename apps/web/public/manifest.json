@@ -1,0 +1,14 @@
+{
+  "name": "AyuVerify — Herbal Supply Chain Traceability",
+  "short_name": "AyuVerify",
+  "description": "Cryptographic & AI-driven traceability for Ayurvedic medicinal-plant supply chains",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#0d6e3f",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["productivity", "health", "business"]
+}
