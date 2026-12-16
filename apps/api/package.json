@@ -8,7 +8,7 @@
     "build": "tsc --project tsconfig.json",
     "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
     "start": "node --experimental-sqlite dist/index.js",
-    "test": "node --experimental-sqlite --experimental-vm-modules ../../node_modules/.pnpm/jest@29.7.0_@types+node@20.14.0/node_modules/jest/bin/jest.js --config jest.config.js --forceExit",
+    "test": "node --experimental-sqlite --experimental-vm-modules ../../node_modules/jest/bin/jest.js --config jest.config.js --forceExit",
     "db:seed": "node --experimental-sqlite -r ts-node/register src/db/seed.ts",
     "db:reset": "node --no-warnings --experimental-sqlite reset-db.js && pnpm db:seed",
     "lint": "tsc --noEmit"

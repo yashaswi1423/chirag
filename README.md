@@ -250,7 +250,7 @@ node --experimental-sqlite dist/index.js
 ```bash
 pnpm install && pnpm build                              # from the repo root
 cd services/ml && python -m venv .venv                  # then install requirements (step 2)
-cd ../../apps/mobile && npm install && npx expo export -p web   # creates dist/ for `node server.js`
+cd ../../apps/mobile && npx expo export -p web   # creates dist/ for `node server.js`
 ```
 
 ### 2. Start the ML Service
